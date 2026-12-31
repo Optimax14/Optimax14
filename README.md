@@ -5,3 +5,5 @@ PhD student at the University of Florida. I work on GPU sparse solvers and robot
 - [RPX](https://github.com/IRVLUTD/RPX): a real-world benchmark for robot perception
 
 [Website](https://optimax14.github.io) · [X](https://x.com/Itay_Kadosh)
+
+![profile views](https://komarev.com/ghpvc/?username=Optimax14&label=profile+views&color=lightgrey&style=flat)
